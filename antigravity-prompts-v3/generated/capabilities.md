@@ -2,13 +2,13 @@
 
 > GENERATED CACHE — do not edit directly.
 > Generator: antigravity-harness-v3
-> Generated: 2026-11-27T16:21:08.885403+00:00
-> Source revision: main@f8ced41
+> Generated: 2026-11-27T16:25:56.344451+00:00
+> Source revision: main@3621873
 > Source of truth: repository code, configs and Git history.
 
 ## Git Status
 - branch: `main`
-- HEAD: `f8ced41`
+- HEAD: `3621873`
 
 ## Detected Configurations & Tooling
 - `.ai-memory.toml`
