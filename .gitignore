@@ -1,0 +1,35 @@
+# Dependencies & Build Outputs
+node_modules/
+.pnpm-store/
+.venv/
+venv/
+__pycache__/
+target/
+dist/
+build/
+.next/
+out/
+coverage/
+*.tsbuildinfo
+
+# Secrets & Environment (NEVER COMMIT)
+.env
+.env.*
+!.env.example
+!*.env.example
+**/.env
+**/.env.*
+!**/.env.example
+*.pem
+*.key
+*.cert
+*id_rsa*
+*id_ed25519*
+
+# Runtime, Logs & Uploads
+logs/
+*.log
+uploads/
+backups/
+chrome-profile/
+.DS_Store

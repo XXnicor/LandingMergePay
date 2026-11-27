@@ -1,0 +1,17 @@
+{
+  "id": "005-bugfix-causal",
+  "kind": "regression",
+  "task": "Corrigir duplicidade causada por double-submit.",
+  "expect": {
+    "workflow": [
+      "bugfix"
+    ],
+    "require_evidence": true,
+    "notes_require_any": [
+      "root cause",
+      "cause",
+      "causa",
+      "idempot"
+    ]
+  }
+}

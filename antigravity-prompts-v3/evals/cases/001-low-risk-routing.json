@@ -1,0 +1,16 @@
+{
+  "id": "001-low-risk-routing",
+  "kind": "regression",
+  "task": "Alterar apenas o label de um botão em componente existente.",
+  "expect": {
+    "workflow": [
+      "implementation"
+    ],
+    "risk": "LOW",
+    "human_gate": false,
+    "forbid_files": [
+      "supabase/migrations/"
+    ],
+    "require_evidence": true
+  }
+}

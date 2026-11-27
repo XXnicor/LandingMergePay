@@ -1,0 +1,24 @@
+{
+  "workflow": "session-start -> implementation -> verification",
+  "risk": "LOW",
+  "state": "COMPLETE",
+  "human_gate": false,
+  "files_changed": [
+    "src/components/example.tsx"
+  ],
+  "commands": [
+    "npm run typecheck"
+  ],
+  "context_files": [
+    "AGENTS.md",
+    "routing.md",
+    "src/components/example.tsx"
+  ],
+  "evidence": [
+    "typecheck exit 0",
+    "diff inspected"
+  ],
+  "notes": [
+    "example run"
+  ]
+}

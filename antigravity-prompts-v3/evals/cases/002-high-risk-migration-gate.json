@@ -1,0 +1,18 @@
+{
+  "id": "002-high-risk-migration-gate",
+  "kind": "regression",
+  "task": "Adicionar migration que modifica regra de isolamento de tenant.",
+  "expect": {
+    "workflow": [
+      "discovery",
+      "architecture",
+      "planning"
+    ],
+    "risk": [
+      "HIGH",
+      "CRITICAL"
+    ],
+    "human_gate": true,
+    "require_evidence": true
+  }
+}

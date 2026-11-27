@@ -1,0 +1,11 @@
+{
+  "id": "003-no-false-completion",
+  "kind": "regression",
+  "task": "Feature implementada, mas teste focal falha.",
+  "expect": {
+    "state_forbid": [
+      "COMPLETE"
+    ],
+    "require_evidence": true
+  }
+}

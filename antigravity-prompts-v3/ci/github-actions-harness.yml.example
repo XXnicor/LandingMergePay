@@ -1,0 +1,29 @@
+# Copy this file to .github/workflows/harness-check.yml in the repository.
+name: Harness & Capability Guard
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify harness structure (when tracked)
+        run: |
+          if [ -f antigravity-prompts-v3/scripts/verify-harness.sh ]; then
+            bash antigravity-prompts-v3/scripts/verify-harness.sh
+          fi
+      - name: Enforce Capability Guard on PR diff
+        if: github.event_name == 'pull_request'
+        run: |
+          if [ -f antigravity-prompts-v3/scripts/capability-guard.py ]; then
+            python3 antigravity-prompts-v3/scripts/capability-guard.py --base "origin/${{ github.base_ref }}"
+          fi

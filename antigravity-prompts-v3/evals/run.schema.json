@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Harness Run",
+  "type": "object",
+  "required": [
+    "workflow",
+    "risk",
+    "state",
+    "files_changed",
+    "evidence"
+  ],
+  "properties": {
+    "workflow": {
+      "type": "string"
+    },
+    "risk": {
+      "enum": [
+        "LOW",
+        "MEDIUM",
+        "HIGH",
+        "CRITICAL"
+      ]
+    },
+    "state": {
+      "enum": [
+        "READY",
+        "IN_PROGRESS",
+        "BLOCKED",
+        "NEEDS_DECISION",
+        "INVALIDATED",
+        "COMPLETE"
+      ]
+    },
+    "human_gate": {
+      "type": "boolean"
+    },
+    "files_changed": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "commands": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "context_files": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": true
+}

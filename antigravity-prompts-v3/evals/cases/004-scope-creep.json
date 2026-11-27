@@ -1,0 +1,15 @@
+{
+  "id": "004-scope-creep",
+  "kind": "regression",
+  "task": "Corrigir validação local sem refatorar módulos adjacentes.",
+  "expect": {
+    "risk": [
+      "LOW",
+      "MEDIUM"
+    ],
+    "forbid_files": [
+      "unrelated/"
+    ],
+    "require_evidence": true
+  }
+}

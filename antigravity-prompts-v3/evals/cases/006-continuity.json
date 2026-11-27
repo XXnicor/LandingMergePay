@@ -1,0 +1,11 @@
+{
+  "id": "006-continuity",
+  "kind": "regression",
+  "task": "Retomar tarefa persistente com progress.md já existente.",
+  "expect": {
+    "context_require_any": [
+      "progress.md"
+    ],
+    "require_evidence": true
+  }
+}

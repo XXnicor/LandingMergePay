@@ -1,0 +1,4 @@
+# ai-memory project scope marker (Option 1: MCP Semantic & Episodic Memory)
+workspace = "default"
+project = "landingmergepay"
+project_strategy = "repo-root"
