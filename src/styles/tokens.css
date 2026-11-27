@@ -1,0 +1,102 @@
+:root {
+  --font-read: 'Newsreader', 'New York', Charter, Georgia, serif;
+  --font-ui: 'Hanken Grotesk', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+
+  --gutter: clamp(16px, 4vw, 48px);
+  --wrap-max: 1180px;
+
+  --ease-ui: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-enter: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Light theme baseline */
+  --page: #ffffff;
+  --pane: #f5f5f6;
+  --pane-2: #ebebee;
+  --card-surface: #ffffff;
+  --ink: #1f1f23;
+  --ink-2: #4f4f57;
+  --ink-3: #6c6c75;
+  --hair: rgba(0, 0, 0, 0.085);
+  --hair-strong: rgba(0, 0, 0, 0.16);
+
+  --loom: #0f5b52;
+  --loom-hover: #0c4a43;
+  --loom-ink: #eef4f2;
+  --loom-muted: rgba(238, 244, 242, 0.82);
+  --loom-card: rgba(0, 0, 0, 0.22);
+  --loom-hair: rgba(255, 255, 255, 0.15);
+
+  --verdigris: #137569;
+  --madder: #b4433a;
+  --woad: #395596;
+  --weld: #9c6b0e;
+  --sel: #dcece8;
+
+  --window-bg: #f8f8fa;
+  --window-sidebar: #f1f1f4;
+  --window-shadow: 0 24px 40px rgba(15, 40, 36, 0.14), 0 2px 8px rgba(0, 0, 0, 0.06);
+  --panel-shadow: 0 0 0 1px var(--hair), 0 10px 28px -18px rgba(0, 0, 0, 0.18);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --page: #161618;
+    --pane: #1e1e21;
+    --pane-2: #26262b;
+    --card-surface: #19191c;
+    --ink: #ececef;
+    --ink-2: #b4b4bc;
+    --ink-3: #8f8f98;
+    --hair: rgba(255, 255, 255, 0.08);
+    --hair-strong: rgba(255, 255, 255, 0.15);
+
+    --loom: #0c4741;
+    --loom-hover: #0f5951;
+    --loom-ink: #eef4f2;
+    --loom-muted: rgba(238, 244, 242, 0.8);
+    --loom-card: rgba(0, 0, 0, 0.24);
+    --loom-hair: rgba(255, 255, 255, 0.14);
+
+    --verdigris: #4cc3ae;
+    --madder: #e07a6a;
+    --woad: #8aa3e2;
+    --weld: #e3b04b;
+    --sel: #1f3a36;
+
+    --window-bg: #1b1b1f;
+    --window-sidebar: #18181b;
+    --window-shadow: 0 30px 48px rgba(0, 0, 0, 0.56), 0 0 0 1px rgba(255, 255, 255, 0.08);
+    --panel-shadow: 0 0 0 1px var(--hair), 0 12px 32px -18px rgba(0, 0, 0, 0.45);
+  }
+}
+
+:root[data-theme='dark'] {
+  --page: #161618;
+  --pane: #1e1e21;
+  --pane-2: #26262b;
+  --card-surface: #19191c;
+  --ink: #ececef;
+  --ink-2: #b4b4bc;
+  --ink-3: #8f8f98;
+  --hair: rgba(255, 255, 255, 0.08);
+  --hair-strong: rgba(255, 255, 255, 0.15);
+
+  --loom: #0c4741;
+  --loom-hover: #0f5951;
+  --loom-ink: #eef4f2;
+  --loom-muted: rgba(238, 244, 242, 0.8);
+  --loom-card: rgba(0, 0, 0, 0.24);
+  --loom-hair: rgba(255, 255, 255, 0.14);
+
+  --verdigris: #4cc3ae;
+  --madder: #e07a6a;
+  --woad: #8aa3e2;
+  --weld: #e3b04b;
+  --sel: #1f3a36;
+
+  --window-bg: #1b1b1f;
+  --window-sidebar: #18181b;
+  --window-shadow: 0 30px 48px rgba(0, 0, 0, 0.56), 0 0 0 1px rgba(255, 255, 255, 0.08);
+  --panel-shadow: 0 0 0 1px var(--hair), 0 12px 32px -18px rgba(0, 0, 0, 0.45);
+}
